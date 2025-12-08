@@ -8,7 +8,7 @@ projects:
       checkoutFrom: 
         revision: main 
       remotes: 
-        origin: 'https://github.com/zosconnect/sample-db2-api.git' 
+        origin: 'https://github.ibm.com/Shafeik-Alam/apiProjectWorkspace.git' 
     name: employees-api 
 components: 
   - name: tools 
