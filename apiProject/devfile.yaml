@@ -1,6 +1,6 @@
 schemaVersion: 2.3.0 
 metadata: 
-  name: sample-db2-api 
+  name: employees-api 
 attributes: 
   controller.devfile.io/storage-type: ephemeral 
 projects: 
